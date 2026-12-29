@@ -11,4 +11,3 @@ print(f"Remise :{remise:.2f} DH")
 print(f"A payer : {payer:.2f} DH")
 
 
-
